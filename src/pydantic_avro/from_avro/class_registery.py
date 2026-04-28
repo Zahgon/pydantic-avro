@@ -13,17 +13,17 @@ class ClassRegistry:
 
     def add_class(self, name: str, class_def: str):
         """Add a class to the registry."""
-        self._classes[name] = class_def
+        pass
 
     @property
     def classes(self) -> dict:
         """Get all classes in the registry."""
-        return self._classes
+        pass
 
     def has_class(self, name: str) -> bool:
         """Check if a class is in the registry."""
-        return name in self._classes.keys()
+        pass
 
     def clear(self):
         """Clear all classes from the registry."""
-        self._classes.clear()
+        pass
